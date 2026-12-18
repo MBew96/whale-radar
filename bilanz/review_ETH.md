@@ -1,9 +1,9 @@
-Stand: 18.12.2026 01:48 Uhr deutscher Zeit (2026-12-18T00:48Z)
+Stand: 18.12.2026 07:45 Uhr deutscher Zeit (2026-12-18T06:45Z)
 
-## Signal-Bilanz ETH · 29.09.2026 00:50 bis 18.12.2026 00:07
-Messungen: 4412 über 80,0 Tage · Lücken > 30 Min.: 144 · Scanfehler gesamt: 0
-Börsendaten (Beobachtung): 4320 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
-Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191) · 24h: 40 % (n=40)
+## Signal-Bilanz ETH · 29.09.2026 00:50 bis 18.12.2026 03:10
+Messungen: 4413 über 80,1 Tage · Lücken > 30 Min.: 145 · Scanfehler gesamt: 0
+Börsendaten (Beobachtung): 4321 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
+Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191) · 24h: 41 % (n=41)
 
 | Signal | Horizont | Fälle (L/S) | Trefferquote | Markt-Vergleich | Ø Bewegung in Signalrichtung | 1. / 2. Hälfte | Urteil |
 |---|---|---|---|---|---|---|---|
@@ -12,13 +12,13 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191)
 | Bias aller Wale | 24h | 0 | – | – | – | – | zu wenig Daten |
 | Bias der Gewinner-Wale | 1h | 601 (170/431) | 48 % | 49 % | 0,00 % | 47 % / 50 % | unklar |
 | Bias der Gewinner-Wale | 4h | 171 (48/123) | 48 % | 49 % | -0,05 % | 48 % / 48 % | unklar |
-| Bias der Gewinner-Wale | 24h | 38 (10/28) | 47 % | 55 % | 0,07 % | 42 % / 53 % | Gegenindikator? |
+| Bias der Gewinner-Wale | 24h | 39 (10/29) | 46 % | 54 % | -0,03 % | 42 % / 50 % | Gegenindikator? |
 | Gegen die Verlierer-Wale | 1h | 591 (119/472) | 47 % | 49 % | 0,01 % | 45 % / 50 % | unklar |
 | Gegen die Verlierer-Wale | 4h | 170 (35/135) | 49 % | 48 % | -0,01 % | 51 % / 47 % | unklar |
-| Gegen die Verlierer-Wale | 24h | 38 (8/30) | 63 % | 56 % | 0,37 % | 63 % / 63 % | bewährt |
+| Gegen die Verlierer-Wale | 24h | 39 (8/31) | 62 % | 55 % | 0,26 % | 63 % / 60 % | bewährt |
 | Aufbau/Abbau der letzten 4 Std. | 1h | 250 (121/129) | 54 % | 50 % | 0,05 % | 48 % / 60 % | unklar |
 | Aufbau/Abbau der letzten 4 Std. | 4h | 101 (49/52) | 50 % | 50 % | 0,04 % | 50 % / 51 % | unklar |
-| Aufbau/Abbau der letzten 4 Std. | 24h | 25 (9/16) | 48 % | 53 % | 0,28 % | 42 % / 54 % | zu wenig Daten |
+| Aufbau/Abbau der letzten 4 Std. | 24h | 25 (9/16) | 48 % | 52 % | 0,28 % | 42 % / 54 % | zu wenig Daten |
 | Squeeze-Risiko (Druck + Liq.-Nähe) | 1h | 0 | – | – | – | – | zu wenig Daten |
 | Squeeze-Risiko (Druck + Liq.-Nähe) | 4h | 0 | – | – | – | – | zu wenig Daten |
 | Squeeze-Risiko (Druck + Liq.-Nähe) | 24h | 0 | – | – | – | – | zu wenig Daten |
@@ -27,22 +27,22 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191)
 | Nächster großer Liquidations-Cluster | 24h | 22 (5/17) | 59 % | 55 % | 0,20 % | 55 % / 64 % | zu wenig Daten |
 | Intraday-Kompass (gewichtete Summe) | 1h | 64 (12/52) | 44 % | 49 % | -0,01 % | 44 % / 44 % | unklar |
 | Intraday-Kompass (gewichtete Summe) | 4h | 31 (5/26) | 45 % | 48 % | 0,05 % | 33 % / 56 % | unklar |
-| Intraday-Kompass (gewichtete Summe) | 24h | 12 (2/10) | 50 % | 57 % | 0,41 % | 17 % / 83 % | zu wenig Daten |
+| Intraday-Kompass (gewichtete Summe) | 24h | 12 (2/10) | 50 % | 56 % | 0,41 % | 17 % / 83 % | zu wenig Daten |
 | Coinbase-Premium (US-Nachfrage) (Beobachtung) | 1h | 106 (19/87) | 51 % | 49 % | -0,08 % | 43 % / 58 % | unklar |
 | Coinbase-Premium (US-Nachfrage) (Beobachtung) | 4h | 57 (11/46) | 35 % | 48 % | -0,13 % | 36 % / 34 % | Gegenindikator? |
 | Coinbase-Premium (US-Nachfrage) (Beobachtung) | 24h | 20 (7/13) | 60 % | 53 % | 0,33 % | 60 % / 60 % | zu wenig Daten |
 | Gegen teures Funding der Börsen (Beobachtung) | 1h | 117 (117/0) | 50 % | 52 % | -0,00 % | 48 % / 53 % | unklar |
 | Gegen teures Funding der Börsen (Beobachtung) | 4h | 46 (46/0) | 59 % | 53 % | 0,11 % | 52 % / 65 % | unklar |
-| Gegen teures Funding der Börsen (Beobachtung) | 24h | 17 (17/0) | 35 % | 40 % | -0,66 % | 25 % / 44 % | zu wenig Daten |
+| Gegen teures Funding der Börsen (Beobachtung) | 24h | 17 (17/0) | 35 % | 41 % | -0,66 % | 25 % / 44 % | zu wenig Daten |
 | Neues Geld an den Börsen (OI 4 Std. + Kursrichtung) (Beobachtung) | 1h | 80 (67/13) | 45 % | 51 % | -0,03 % | 42 % / 48 % | Gegenindikator? |
 | Neues Geld an den Börsen (OI 4 Std. + Kursrichtung) (Beobachtung) | 4h | 39 (32/7) | 44 % | 52 % | -0,09 % | 58 % / 30 % | unklar |
-| Neues Geld an den Börsen (OI 4 Std. + Kursrichtung) (Beobachtung) | 24h | 18 (16/2) | 50 % | 42 % | 0,10 % | 33 % / 67 % | zu wenig Daten |
+| Neues Geld an den Börsen (OI 4 Std. + Kursrichtung) (Beobachtung) | 24h | 18 (16/2) | 50 % | 43 % | 0,10 % | 33 % / 67 % | zu wenig Daten |
 | Große Positionen an OKX/Bitget/Gate (Beobachtung) | 1h | 413 (0/413) | 46 % | 48 % | 0,01 % | 47 % / 46 % | unklar |
 | Große Positionen an OKX/Bitget/Gate (Beobachtung) | 4h | 124 (0/124) | 41 % | 47 % | 0,02 % | 47 % / 35 % | unklar |
-| Große Positionen an OKX/Bitget/Gate (Beobachtung) | 24h | 31 (0/31) | 45 % | 60 % | 0,15 % | 53 % / 38 % | Gegenindikator? |
+| Große Positionen an OKX/Bitget/Gate (Beobachtung) | 24h | 32 (0/32) | 44 % | 59 % | 0,02 % | 50 % / 38 % | Gegenindikator? |
 | Binance-Spot-Käufe gegen -Verkäufe (1 Std.) (Beobachtung) | 1h | 545 (278/267) | 50 % | 50 % | 0,01 % | 52 % / 49 % | unklar |
 | Binance-Spot-Käufe gegen -Verkäufe (1 Std.) (Beobachtung) | 4h | 170 (91/79) | 48 % | 50 % | -0,01 % | 48 % / 47 % | unklar |
-| Binance-Spot-Käufe gegen -Verkäufe (1 Std.) (Beobachtung) | 24h | 35 (20/15) | 43 % | 49 % | -0,30 % | 41 % / 44 % | unklar |
+| Binance-Spot-Käufe gegen -Verkäufe (1 Std.) (Beobachtung) | 24h | 36 (21/15) | 44 % | 49 % | -0,18 % | 39 % / 50 % | unklar |
 | Gewinner-Wale longiger/shortiger als üblich (72 Std.) (Beobachtung) | 1h | 212 (50/162) | 50 % | 49 % | 0,03 % | 49 % / 51 % | unklar |
 | Gewinner-Wale longiger/shortiger als üblich (72 Std.) (Beobachtung) | 4h | 66 (18/48) | 45 % | 48 % | 0,06 % | 48 % / 42 % | unklar |
 | Gewinner-Wale longiger/shortiger als üblich (72 Std.) (Beobachtung) | 24h | 17 (6/11) | 47 % | 53 % | -0,43 % | 62 % / 33 % | zu wenig Daten |
@@ -58,13 +58,13 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191)
 
 ### Relative Wal-Signale – nur ungesehene Fälle ab 08.10.2026
 Die Hypothese wurde am 07.10.2026 vorab festgelegt; nur diese Fälle zählen für die Bewertung (REVIEW.md). Markt-Vergleich aus demselben Zeitraum.
-Vergleich (Kurs stieg, ab 08.10.2026): 1h: 52 % (n=524) · 4h: 53 % (n=147) · 24h: 39 % (n=31)
+Vergleich (Kurs stieg, ab 08.10.2026): 1h: 52 % (n=524) · 4h: 53 % (n=147) · 24h: 41 % (n=32)
 
 | Signal | Horizont | Fälle (L/S) | Trefferquote | Markt-Vergleich | Ø Bewegung in Signalrichtung | 1. / 2. Hälfte | Urteil |
 |---|---|---|---|---|---|---|---|
 | Gewinner-Wale longiger/shortiger als üblich (72 Std.) | 1h | 185 (50/135) | 50 % | 49 % | 0,04 % | 46 % / 54 % | unklar |
 | Gewinner-Wale longiger/shortiger als üblich (72 Std.) | 4h | 58 (18/40) | 48 % | 49 % | 0,07 % | 52 % / 45 % | unklar |
-| Gewinner-Wale longiger/shortiger als üblich (72 Std.) | 24h | 14 (6/8) | 50 % | 52 % | -0,48 % | 71 % / 29 % | zu wenig Daten |
+| Gewinner-Wale longiger/shortiger als üblich (72 Std.) | 24h | 14 (6/8) | 50 % | 51 % | -0,48 % | 71 % / 29 % | zu wenig Daten |
 | Gegen Verlierer-Wale, wenn longiger/shortiger als üblich (72 Std.) | 1h | 135 (35/100) | 42 % | 49 % | -0,02 % | 42 % / 43 % | Gegenindikator? |
 | Gegen Verlierer-Wale, wenn longiger/shortiger als üblich (72 Std.) | 4h | 42 (13/29) | 45 % | 49 % | -0,09 % | 57 % / 33 % | unklar |
 | Gegen Verlierer-Wale, wenn longiger/shortiger als üblich (72 Std.) | 24h | 10 (5/5) | 40 % | 50 % | -0,26 % | 60 % / 20 % | zu wenig Daten |
@@ -73,6 +73,6 @@ Vergleich (Kurs stieg, ab 08.10.2026): 1h: 52 % (n=524) · 4h: 53 % (n=147) · 2
 | Alle Wale longiger/shortiger als üblich (72 Std.) | 24h | 9 (5/4) | 67 % | 49 % | 1,85 % | 75 % / 60 % | zu wenig Daten |
 | Kompass B: relative Wal-Signale + Fluss + Magnet | 1h | 123 (21/102) | 48 % | 48 % | 0,05 % | 39 % / 56 % | unklar |
 | Kompass B: relative Wal-Signale + Fluss + Magnet | 4h | 45 (11/34) | 49 % | 48 % | 0,24 % | 45 % / 52 % | unklar |
-| Kompass B: relative Wal-Signale + Fluss + Magnet | 24h | 15 (5/10) | 73 % | 54 % | 1,10 % | 71 % / 75 % | zu wenig Daten |
+| Kompass B: relative Wal-Signale + Fluss + Magnet | 24h | 15 (5/10) | 73 % | 53 % | 1,10 % | 71 % / 75 % | zu wenig Daten |
 
 Hinweis: belastbar erst ab 30 Fällen. Markt-Vergleich = Trefferquote, die ein Signal mit derselben Long/Short-Mischung ohne jedes Wissen erreicht hätte. „bewährt“ = Trefferquote mindestens 6 Prozentpunkte über dem Markt-Vergleich, über 50 % und in beiden Hälften über dem Markt-Vergleich; „Gegenindikator?“ spiegelbildlich.
