@@ -1,4 +1,4 @@
-Stand: 18.12.2026 23:53 Uhr deutscher Zeit (2026-12-18T22:53Z)
+Stand: 19.12.2026 03:19 Uhr deutscher Zeit (2026-12-19T02:19Z)
 
 ## BTC (review.py --coin BTC --kurz)
 BTC Zwischenstand Tag 81/14 (unbewertet): Kompass 1h 45 % (n=139, 43L/96S; Markt 50 %) · 4h 55 % (n=64, 22L/42S; Markt 49 %) · 27× ≥ 30 Fälle, vorn: Alle Wale longiger/shortiger als üblich (72 Std.) 1h 57 % vs. Markt 50 % (n=82, unklar); Alle Wale longiger/shortiger als üblich (72 Std.) 4h 55 % vs. Markt 49 % (n=31, unklar)
@@ -7,4 +7,4 @@ BTC Zwischenstand Tag 81/14 (unbewertet): Kompass 1h 45 % (n=139, 43L/96S; Markt
 ETH Zwischenstand Tag 81/14 (unbewertet): Kompass 1h 44 % (n=64, 12L/52S; Markt 49 %) · 4h 45 % (n=31, 5L/26S; Markt 48 %) · 27× ≥ 30 Fälle, vorn: Alle Wale longiger/shortiger als üblich (72 Std.) 1h 64 % vs. Markt 50 % (n=77, bewährt); Gegen teures Funding der Börsen 4h 59 % vs. Markt 53 % (n=46, unklar)
 
 ## Wetterstation (luecken.py)
-Wetterstation LÜCKE: letzte Messung vor 205 Min.; Lücken > 30 Min. (MESZ): 18.12. 00:07–03:10 (183 Min.); 18.12. 03:10–09:06 (356 Min.); 18.12. 09:06–15:57 (411 Min.); 18.12. 15:57–20:28 (271 Min.); seit 18.12. 20:28 offen (5 Messungen in 24 h)
+Wetterstation LÜCKE: letzte Messung vor 26 Min.; Lücken > 30 Min. (MESZ): 18.12. 03:19–09:06 (346 Min.); 18.12. 09:06–15:57 (411 Min.); 18.12. 15:57–20:28 (271 Min.); 18.12. 20:28–23:58 (210 Min.); 18.12. 23:58–19.12. 02:53 (175 Min.) (5 Messungen in 24 h)

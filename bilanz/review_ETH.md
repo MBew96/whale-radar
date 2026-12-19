@@ -1,8 +1,8 @@
-Stand: 18.12.2026 23:53 Uhr deutscher Zeit (2026-12-18T22:53Z)
+Stand: 19.12.2026 03:19 Uhr deutscher Zeit (2026-12-19T02:19Z)
 
-## Signal-Bilanz ETH · 29.09.2026 00:50 bis 18.12.2026 20:28
-Messungen: 4416 über 80,9 Tage · Lücken > 30 Min.: 148 · Scanfehler gesamt: 0
-Börsendaten (Beobachtung): 4324 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
+## Signal-Bilanz ETH · 29.09.2026 00:50 bis 19.12.2026 02:53
+Messungen: 4418 über 81,1 Tage · Lücken > 30 Min.: 150 · Scanfehler gesamt: 0
+Börsendaten (Beobachtung): 4326 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
 Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191) · 24h: 41 % (n=41)
 
 | Signal | Horizont | Fälle (L/S) | Trefferquote | Markt-Vergleich | Ø Bewegung in Signalrichtung | 1. / 2. Hälfte | Urteil |
@@ -24,7 +24,7 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191)
 | Squeeze-Risiko (Druck + Liq.-Nähe) | 24h | 0 | – | – | – | – | zu wenig Daten |
 | Nächster großer Liquidations-Cluster | 1h | 321 (56/265) | 49 % | 49 % | 0,03 % | 53 % / 45 % | unklar |
 | Nächster großer Liquidations-Cluster | 4h | 96 (18/78) | 44 % | 48 % | 0,09 % | 44 % / 44 % | unklar |
-| Nächster großer Liquidations-Cluster | 24h | 22 (5/17) | 59 % | 55 % | 0,20 % | 55 % / 64 % | zu wenig Daten |
+| Nächster großer Liquidations-Cluster | 24h | 23 (5/18) | 57 % | 55 % | 0,02 % | 55 % / 58 % | zu wenig Daten |
 | Intraday-Kompass (gewichtete Summe) | 1h | 64 (12/52) | 44 % | 49 % | -0,01 % | 44 % / 44 % | unklar |
 | Intraday-Kompass (gewichtete Summe) | 4h | 31 (5/26) | 45 % | 48 % | 0,05 % | 33 % / 56 % | unklar |
 | Intraday-Kompass (gewichtete Summe) | 24h | 12 (2/10) | 50 % | 56 % | 0,41 % | 17 % / 83 % | zu wenig Daten |
@@ -54,7 +54,7 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191)
 | Alle Wale longiger/shortiger als üblich (72 Std.) (Beobachtung) | 24h | 10 (6/4) | 60 % | 48 % | 1,61 % | 60 % / 60 % | zu wenig Daten |
 | Kompass B: relative Wal-Signale + Fluss + Magnet (Beobachtung) | 1h | 182 (23/159) | 48 % | 48 % | 0,03 % | 46 % / 49 % | unklar |
 | Kompass B: relative Wal-Signale + Fluss + Magnet (Beobachtung) | 4h | 66 (12/54) | 45 % | 48 % | 0,18 % | 39 % / 52 % | unklar |
-| Kompass B: relative Wal-Signale + Fluss + Magnet (Beobachtung) | 24h | 22 (5/17) | 64 % | 55 % | 0,93 % | 64 % / 64 % | zu wenig Daten |
+| Kompass B: relative Wal-Signale + Fluss + Magnet (Beobachtung) | 24h | 23 (5/18) | 61 % | 55 % | 0,73 % | 64 % / 58 % | zu wenig Daten |
 
 ### Relative Wal-Signale – nur ungesehene Fälle ab 08.10.2026
 Die Hypothese wurde am 07.10.2026 vorab festgelegt; nur diese Fälle zählen für die Bewertung (REVIEW.md). Markt-Vergleich aus demselben Zeitraum.
@@ -73,6 +73,6 @@ Vergleich (Kurs stieg, ab 08.10.2026): 1h: 52 % (n=524) · 4h: 53 % (n=147) · 2
 | Alle Wale longiger/shortiger als üblich (72 Std.) | 24h | 9 (5/4) | 67 % | 49 % | 1,85 % | 75 % / 60 % | zu wenig Daten |
 | Kompass B: relative Wal-Signale + Fluss + Magnet | 1h | 123 (21/102) | 48 % | 48 % | 0,05 % | 39 % / 56 % | unklar |
 | Kompass B: relative Wal-Signale + Fluss + Magnet | 4h | 45 (11/34) | 49 % | 48 % | 0,24 % | 45 % / 52 % | unklar |
-| Kompass B: relative Wal-Signale + Fluss + Magnet | 24h | 15 (5/10) | 73 % | 53 % | 1,10 % | 71 % / 75 % | zu wenig Daten |
+| Kompass B: relative Wal-Signale + Fluss + Magnet | 24h | 16 (5/11) | 69 % | 54 % | 0,79 % | 75 % / 62 % | zu wenig Daten |
 
 Hinweis: belastbar erst ab 30 Fällen. Markt-Vergleich = Trefferquote, die ein Signal mit derselben Long/Short-Mischung ohne jedes Wissen erreicht hätte. „bewährt“ = Trefferquote mindestens 6 Prozentpunkte über dem Markt-Vergleich, über 50 % und in beiden Hälften über dem Markt-Vergleich; „Gegenindikator?“ spiegelbildlich.
