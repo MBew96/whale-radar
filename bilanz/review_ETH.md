@@ -1,9 +1,9 @@
-Stand: 20.12.2026 14:32 Uhr deutscher Zeit (2026-12-20T13:32Z)
+Stand: 20.12.2026 19:36 Uhr deutscher Zeit (2026-12-20T18:36Z)
 
-## Signal-Bilanz ETH · 29.09.2026 00:50 bis 20.12.2026 08:35
-Messungen: 4425 über 82,4 Tage · Lücken > 30 Min.: 157 · Scanfehler gesamt: 0
-Börsendaten (Beobachtung): 4333 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
-Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191) · 24h: 40 % (n=42)
+## Signal-Bilanz ETH · 29.09.2026 00:50 bis 20.12.2026 18:57
+Messungen: 4427 über 82,8 Tage · Lücken > 30 Min.: 159 · Scanfehler gesamt: 0
+Börsendaten (Beobachtung): 4335 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
+Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=192) · 24h: 40 % (n=42)
 
 | Signal | Horizont | Fälle (L/S) | Trefferquote | Markt-Vergleich | Ø Bewegung in Signalrichtung | 1. / 2. Hälfte | Urteil |
 |---|---|---|---|---|---|---|---|
@@ -11,10 +11,10 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191)
 | Bias aller Wale | 4h | 0 | – | – | – | – | zu wenig Daten |
 | Bias aller Wale | 24h | 0 | – | – | – | – | zu wenig Daten |
 | Bias der Gewinner-Wale | 1h | 601 (170/431) | 48 % | 49 % | 0,00 % | 47 % / 50 % | unklar |
-| Bias der Gewinner-Wale | 4h | 171 (48/123) | 48 % | 49 % | -0,05 % | 48 % / 48 % | unklar |
+| Bias der Gewinner-Wale | 4h | 172 (48/124) | 48 % | 49 % | -0,05 % | 49 % / 48 % | unklar |
 | Bias der Gewinner-Wale | 24h | 40 (10/30) | 48 % | 55 % | -0,02 % | 40 % / 55 % | unklar |
 | Gegen die Verlierer-Wale | 1h | 591 (119/472) | 47 % | 49 % | 0,01 % | 45 % / 50 % | unklar |
-| Gegen die Verlierer-Wale | 4h | 170 (35/135) | 49 % | 48 % | -0,01 % | 51 % / 47 % | unklar |
+| Gegen die Verlierer-Wale | 4h | 171 (35/136) | 49 % | 48 % | -0,01 % | 51 % / 48 % | unklar |
 | Gegen die Verlierer-Wale | 24h | 40 (8/32) | 62 % | 56 % | 0,26 % | 65 % / 60 % | bewährt |
 | Aufbau/Abbau der letzten 4 Std. | 1h | 250 (121/129) | 54 % | 50 % | 0,05 % | 48 % / 60 % | unklar |
 | Aufbau/Abbau der letzten 4 Std. | 4h | 101 (49/52) | 50 % | 50 % | 0,04 % | 50 % / 51 % | unklar |
@@ -44,7 +44,7 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191)
 | Binance-Spot-Käufe gegen -Verkäufe (1 Std.) (Beobachtung) | 4h | 170 (91/79) | 48 % | 50 % | -0,01 % | 48 % / 47 % | unklar |
 | Binance-Spot-Käufe gegen -Verkäufe (1 Std.) (Beobachtung) | 24h | 36 (21/15) | 44 % | 48 % | -0,18 % | 39 % / 50 % | unklar |
 | Gewinner-Wale longiger/shortiger als üblich (72 Std.) (Beobachtung) | 1h | 212 (50/162) | 50 % | 49 % | 0,03 % | 49 % / 51 % | unklar |
-| Gewinner-Wale longiger/shortiger als üblich (72 Std.) (Beobachtung) | 4h | 66 (18/48) | 45 % | 48 % | 0,06 % | 48 % / 42 % | unklar |
+| Gewinner-Wale longiger/shortiger als üblich (72 Std.) (Beobachtung) | 4h | 66 (18/48) | 45 % | 49 % | 0,06 % | 48 % / 42 % | unklar |
 | Gewinner-Wale longiger/shortiger als üblich (72 Std.) (Beobachtung) | 24h | 17 (6/11) | 47 % | 53 % | -0,43 % | 62 % / 33 % | zu wenig Daten |
 | Gegen Verlierer-Wale, wenn longiger/shortiger als üblich (72 Std.) (Beobachtung) | 1h | 209 (64/145) | 43 % | 49 % | -0,03 % | 42 % / 44 % | Gegenindikator? |
 | Gegen Verlierer-Wale, wenn longiger/shortiger als üblich (72 Std.) (Beobachtung) | 4h | 67 (26/41) | 49 % | 49 % | -0,04 % | 55 % / 44 % | unklar |
@@ -58,7 +58,7 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 53 % (n=191)
 
 ### Relative Wal-Signale – nur ungesehene Fälle ab 08.10.2026
 Die Hypothese wurde am 07.10.2026 vorab festgelegt; nur diese Fälle zählen für die Bewertung (REVIEW.md). Markt-Vergleich aus demselben Zeitraum.
-Vergleich (Kurs stieg, ab 08.10.2026): 1h: 52 % (n=524) · 4h: 53 % (n=147) · 24h: 39 % (n=33)
+Vergleich (Kurs stieg, ab 08.10.2026): 1h: 52 % (n=524) · 4h: 53 % (n=148) · 24h: 39 % (n=33)
 
 | Signal | Horizont | Fälle (L/S) | Trefferquote | Markt-Vergleich | Ø Bewegung in Signalrichtung | 1. / 2. Hälfte | Urteil |
 |---|---|---|---|---|---|---|---|
@@ -72,7 +72,7 @@ Vergleich (Kurs stieg, ab 08.10.2026): 1h: 52 % (n=524) · 4h: 53 % (n=147) · 2
 | Alle Wale longiger/shortiger als üblich (72 Std.) | 4h | 23 (15/8) | 61 % | 51 % | 0,54 % | 64 % / 58 % | zu wenig Daten |
 | Alle Wale longiger/shortiger als üblich (72 Std.) | 24h | 9 (5/4) | 67 % | 49 % | 1,85 % | 75 % / 60 % | zu wenig Daten |
 | Kompass B: relative Wal-Signale + Fluss + Magnet | 1h | 123 (21/102) | 48 % | 48 % | 0,05 % | 39 % / 56 % | unklar |
-| Kompass B: relative Wal-Signale + Fluss + Magnet | 4h | 45 (11/34) | 49 % | 48 % | 0,24 % | 45 % / 52 % | unklar |
+| Kompass B: relative Wal-Signale + Fluss + Magnet | 4h | 45 (11/34) | 49 % | 49 % | 0,24 % | 45 % / 52 % | unklar |
 | Kompass B: relative Wal-Signale + Fluss + Magnet | 24h | 16 (5/11) | 69 % | 54 % | 0,79 % | 75 % / 62 % | zu wenig Daten |
 
 Hinweis: belastbar erst ab 30 Fällen. Markt-Vergleich = Trefferquote, die ein Signal mit derselben Long/Short-Mischung ohne jedes Wissen erreicht hätte. „bewährt“ = Trefferquote mindestens 6 Prozentpunkte über dem Markt-Vergleich, über 50 % und in beiden Hälften über dem Markt-Vergleich; „Gegenindikator?“ spiegelbildlich.
