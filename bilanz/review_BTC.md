@@ -1,9 +1,9 @@
-Stand: 25.12.2026 00:35 Uhr deutscher Zeit (2026-12-24T23:35Z)
+Stand: 25.12.2026 07:27 Uhr deutscher Zeit (2026-12-25T06:27Z)
 
-## Signal-Bilanz BTC · 29.09.2026 00:50 bis 24.12.2026 21:36
-Messungen: 4444 über 86,9 Tage · Lücken > 30 Min.: 176 · Scanfehler gesamt: 0
-Börsendaten (Beobachtung): 4352 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
-Vergleich (Kurs stieg, Abstand = Horizont): 1h: 50 % (n=684) · 4h: 52 % (n=194) · 24h: 45 % (n=42)
+## Signal-Bilanz BTC · 29.09.2026 00:50 bis 25.12.2026 01:41
+Messungen: 4445 über 87,1 Tage · Lücken > 30 Min.: 177 · Scanfehler gesamt: 0
+Börsendaten (Beobachtung): 4353 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
+Vergleich (Kurs stieg, Abstand = Horizont): 1h: 50 % (n=684) · 4h: 52 % (n=195) · 24h: 45 % (n=42)
 
 | Signal | Horizont | Fälle (L/S) | Trefferquote | Markt-Vergleich | Ø Bewegung in Signalrichtung | 1. / 2. Hälfte | Urteil |
 |---|---|---|---|---|---|---|---|
@@ -11,10 +11,10 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 50 % (n=684) · 4h: 52 % (n=194)
 | Bias aller Wale | 4h | 22 (0/22) | 50 % | 48 % | 0,14 % | 45 % / 55 % | zu wenig Daten |
 | Bias aller Wale | 24h | 7 (0/7) | 57 % | 55 % | 1,15 % | 33 % / 75 % | zu wenig Daten |
 | Bias der Gewinner-Wale | 1h | 547 (166/381) | 49 % | 50 % | 0,01 % | 48 % / 50 % | unklar |
-| Bias der Gewinner-Wale | 4h | 161 (48/113) | 50 % | 49 % | 0,02 % | 50 % / 49 % | unklar |
+| Bias der Gewinner-Wale | 4h | 162 (48/114) | 49 % | 49 % | 0,01 % | 51 % / 48 % | unklar |
 | Bias der Gewinner-Wale | 24h | 38 (10/28) | 45 % | 52 % | -0,00 % | 47 % / 42 % | Gegenindikator? |
 | Gegen die Verlierer-Wale | 1h | 606 (234/372) | 49 % | 50 % | 0,00 % | 47 % / 52 % | unklar |
-| Gegen die Verlierer-Wale | 4h | 180 (69/111) | 51 % | 50 % | 0,01 % | 46 % / 57 % | unklar |
+| Gegen die Verlierer-Wale | 4h | 181 (69/112) | 51 % | 50 % | -0,00 % | 46 % / 56 % | unklar |
 | Gegen die Verlierer-Wale | 24h | 42 (16/26) | 60 % | 51 % | 0,32 % | 62 % / 57 % | bewährt |
 | Aufbau/Abbau der letzten 4 Std. | 1h | 288 (147/141) | 48 % | 50 % | -0,02 % | 46 % / 49 % | unklar |
 | Aufbau/Abbau der letzten 4 Std. | 4h | 120 (65/55) | 54 % | 50 % | -0,00 % | 53 % / 55 % | unklar |
@@ -26,7 +26,7 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 50 % (n=684) · 4h: 52 % (n=194)
 | Nächster großer Liquidations-Cluster | 4h | 180 (76/104) | 48 % | 50 % | -0,01 % | 50 % / 46 % | unklar |
 | Nächster großer Liquidations-Cluster | 24h | 38 (16/22) | 53 % | 51 % | -0,30 % | 58 % / 47 % | unklar |
 | Intraday-Kompass (gewichtete Summe) | 1h | 139 (43/96) | 45 % | 50 % | 0,00 % | 45 % / 44 % | unklar |
-| Intraday-Kompass (gewichtete Summe) | 4h | 64 (22/42) | 55 % | 50 % | 0,05 % | 59 % / 50 % | unklar |
+| Intraday-Kompass (gewichtete Summe) | 4h | 64 (22/42) | 55 % | 49 % | 0,05 % | 59 % / 50 % | unklar |
 | Intraday-Kompass (gewichtete Summe) | 24h | 24 (11/13) | 33 % | 50 % | -0,34 % | 17 % / 50 % | zu wenig Daten |
 | Coinbase-Premium (US-Nachfrage) (Beobachtung) | 1h | 111 (8/103) | 47 % | 50 % | -0,05 % | 40 % / 54 % | unklar |
 | Coinbase-Premium (US-Nachfrage) (Beobachtung) | 4h | 49 (6/43) | 43 % | 49 % | -0,19 % | 38 % / 48 % | unklar |
@@ -41,7 +41,7 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 50 % (n=684) · 4h: 52 % (n=194)
 | Große Positionen an OKX/Bitget/Gate (Beobachtung) | 4h | 59 (9/50) | 47 % | 49 % | -0,06 % | 59 % / 37 % | unklar |
 | Große Positionen an OKX/Bitget/Gate (Beobachtung) | 24h | 18 (4/14) | 39 % | 53 % | -0,61 % | 44 % / 33 % | zu wenig Daten |
 | Binance-Spot-Käufe gegen -Verkäufe (1 Std.) (Beobachtung) | 1h | 549 (330/219) | 50 % | 50 % | 0,02 % | 51 % / 50 % | unklar |
-| Binance-Spot-Käufe gegen -Verkäufe (1 Std.) (Beobachtung) | 4h | 177 (115/62) | 52 % | 50 % | 0,03 % | 49 % / 55 % | unklar |
+| Binance-Spot-Käufe gegen -Verkäufe (1 Std.) (Beobachtung) | 4h | 178 (116/62) | 52 % | 51 % | 0,04 % | 49 % / 55 % | unklar |
 | Binance-Spot-Käufe gegen -Verkäufe (1 Std.) (Beobachtung) | 24h | 38 (20/18) | 50 % | 50 % | -0,48 % | 47 % / 53 % | unklar |
 | Gewinner-Wale longiger/shortiger als üblich (72 Std.) (Beobachtung) | 1h | 314 (126/188) | 48 % | 50 % | -0,02 % | 46 % / 50 % | unklar |
 | Gewinner-Wale longiger/shortiger als üblich (72 Std.) (Beobachtung) | 4h | 94 (37/57) | 50 % | 50 % | -0,10 % | 45 % / 55 % | unklar |
@@ -58,7 +58,7 @@ Vergleich (Kurs stieg, Abstand = Horizont): 1h: 50 % (n=684) · 4h: 52 % (n=194)
 
 ### Relative Wal-Signale – nur ungesehene Fälle ab 08.10.2026
 Die Hypothese wurde am 07.10.2026 vorab festgelegt; nur diese Fälle zählen für die Bewertung (REVIEW.md). Markt-Vergleich aus demselben Zeitraum.
-Vergleich (Kurs stieg, ab 08.10.2026): 1h: 51 % (n=524) · 4h: 51 % (n=150) · 24h: 42 % (n=33)
+Vergleich (Kurs stieg, ab 08.10.2026): 1h: 51 % (n=524) · 4h: 52 % (n=151) · 24h: 42 % (n=33)
 
 | Signal | Horizont | Fälle (L/S) | Trefferquote | Markt-Vergleich | Ø Bewegung in Signalrichtung | 1. / 2. Hälfte | Urteil |
 |---|---|---|---|---|---|---|---|
