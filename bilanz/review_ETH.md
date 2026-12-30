@@ -1,8 +1,8 @@
-Stand: 30.12.2026 18:47 Uhr deutscher Zeit (2026-12-30T17:47Z)
+Stand: 31.12.2026 00:46 Uhr deutscher Zeit (2026-12-30T23:46Z)
 
-## Signal-Bilanz ETH · 29.09.2026 00:50 bis 30.12.2026 18:26
-Messungen: 4468 über 92,8 Tage · Lücken > 30 Min.: 200 · Scanfehler gesamt: 0
-Börsendaten (Beobachtung): 4376 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
+## Signal-Bilanz ETH · 29.09.2026 00:50 bis 30.12.2026 23:52
+Messungen: 4469 über 93,0 Tage · Lücken > 30 Min.: 201 · Scanfehler gesamt: 0
+Börsendaten (Beobachtung): 4377 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
 Vergleich (Kurs stieg, Abstand = Horizont): 1h: 52 % (n=684) · 4h: 54 % (n=196) · 24h: 40 % (n=43)
 
 | Signal | Horizont | Fälle (L/S) | Trefferquote | Markt-Vergleich | Ø Bewegung in Signalrichtung | 1. / 2. Hälfte | Urteil |
