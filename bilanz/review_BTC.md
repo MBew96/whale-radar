@@ -1,8 +1,8 @@
-Stand: 01.01.2027 21:03 Uhr deutscher Zeit (2027-01-01T20:03Z)
+Stand: 02.01.2027 02:18 Uhr deutscher Zeit (2027-01-02T01:18Z)
 
-## Signal-Bilanz BTC · 29.09.2026 00:50 bis 01.01.2027 20:45
-Messungen: 4476 über 94,9 Tage · Lücken > 30 Min.: 208 · Scanfehler gesamt: 0
-Börsendaten (Beobachtung): 4384 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
+## Signal-Bilanz BTC · 29.09.2026 00:50 bis 02.01.2027 01:56
+Messungen: 4477 über 95,1 Tage · Lücken > 30 Min.: 209 · Scanfehler gesamt: 0
+Börsendaten (Beobachtung): 4385 Messungen seit 29.09.2026 21:19 · häufigste Ausfälle: The operation was aborted due to timeout (32×), kraken BTC (8×), kraken ETH (8×), coingecko (4×), okx top ETH (1×)
 Vergleich (Kurs stieg, Abstand = Horizont): 1h: 50 % (n=684) · 4h: 52 % (n=196) · 24h: 44 % (n=43)
 
 | Signal | Horizont | Fälle (L/S) | Trefferquote | Markt-Vergleich | Ø Bewegung in Signalrichtung | 1. / 2. Hälfte | Urteil |
